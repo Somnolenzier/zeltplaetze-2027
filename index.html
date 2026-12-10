@@ -33,7 +33,6 @@ header p{margin:6px 0 0;color:#cfe3d7;max-width:62ch}
 #map{height:430px;border-radius:10px;border:1px solid var(--line);z-index:0}
 .pin{background:var(--c,#888);color:#fff;border:2px solid #fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg);width:30px;height:30px;display:grid;place-items:center;box-shadow:0 2px 4px rgba(0,0,0,.35)}
 .pin b{transform:rotate(45deg);font:700 14px Barlow,sans-serif}
-.pin.aus{opacity:.3}
 .tafel h2{font-size:26px;margin-bottom:8px}
 .tafel table{width:100%;border-collapse:collapse}
 .tafel th{font-weight:600;font-size:13px;color:var(--mut);text-align:center;padding:4px 2px}
@@ -42,23 +41,12 @@ header p{margin:6px 0 0;color:#cfe3d7;max-width:62ch}
 .tafel td:first-child{text-align:left}
 .tafel tr.row{cursor:pointer}
 .tafel tr.row:hover td{background:var(--soft)}
-.tafel tr.aus{opacity:.35}
 .nr{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--fir);color:#fff;font:700 13px Barlow;margin-right:8px;flex:none}
 .dot{display:inline-block;width:16px;height:16px;border-radius:50%;vertical-align:middle}
 .gruen{background:var(--g)}.gelb{background:var(--y)}.rot{background:var(--r)}
 .leg{font-size:13px;color:var(--mut);margin-top:8px;display:flex;gap:14px;flex-wrap:wrap}
 .leg i{margin-right:4px}
-.filter{background:var(--soft);border-block:1px solid var(--line)}
-.frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
-.frow:first-child{margin-top:0}
-.frow>strong{font-size:14px;width:7.5em}
-.chip{font:500 15px Barlow,sans-serif;min-height:40px;padding:6px 14px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-.chip[aria-pressed=true]{background:var(--fir);border-color:var(--fir);color:#fff}
-.chip:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--tent);outline-offset:2px}
-input[type=search],select{font:16px Barlow,sans-serif;min-height:40px;padding:6px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
-input[type=search]{flex:1 1 220px}
-.count{margin-left:auto;color:var(--mut);font-size:15px;white-space:nowrap}
-.reset{background:none;border:0;color:var(--lake);font:inherit;cursor:pointer;text-decoration:underline;min-height:40px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--tent);outline-offset:2px}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:22px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:16px}
 .card.hl{outline:3px solid var(--tent)}
@@ -100,7 +88,7 @@ details p{margin:6px 0}
 .leer{padding:40px;text-align:center;color:var(--mut);border:1px dashed var(--line);border-radius:12px}
 footer{color:var(--mut);font-size:14px}
 @media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}#map{height:320px}}
-@media(max-width:600px){.frow>strong{width:100%}.count{margin-left:0}.amp{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.amp{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -122,18 +110,6 @@ footer{color:var(--mut);font-size:14px}
   </div>
 </div></section>
 
-<section class="band filter"><div class="wrap">
-  <div class="frow"><strong>Pflicht grün</strong><span id="f-pflicht" class="frow" style="margin:0"></span></div>
-  <div class="frow"><strong>Am Platz</strong><span id="f-merk" class="frow" style="margin:0"></span></div>
-  <div class="frow"><strong>Suche</strong>
-    <input type="search" id="q" placeholder="z. B. See, Babybett, Streichelzoo …">
-    <select id="land" aria-label="Land"><option value="">Alle Länder</option><option value="Deutschland">Deutschland</option><option value="Österreich">Österreich</option></select>
-    <select id="sort" aria-label="Sortierung"><option value="eignung">Nach Eignung</option><option value="nr">Nach Nummer</option><option value="name">Nach Name</option></select>
-    <button class="reset" id="reset" type="button">Filter zurücksetzen</button>
-    <span class="count" id="count"></span>
-  </div>
-</div></section>
-
 <main class="band"><div class="wrap"><div id="cards"></div><details class="raus" id="raus"></details></div></main>
 
 <footer class="band"><div class="wrap" id="foot"></div></footer>
@@ -147,61 +123,18 @@ const P = D.plaetze;
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const KRIT = [['zusammen','Zusammen stehen'],['sanitaer','Sanitär'],['kinder','Kinder'],['unterkunft','Unterkunft'],['naturnah','Naturnah']];
 const MERK = [['am_wasser','Zelte am Wasser'],['schatten','Zelte unter Bäumen'],['badestelle','Baden am Platz'],['spielplatz','Spielplatz'],['tiere','Tiere'],['animation','Kinderanimation'],['restaurant','Restaurant'],['laden','Laden / Brötchen'],['hunde','Hunde erlaubt'],['unterkunft_mit_bad','Unterkunft mit Bad'],['babybett','Babybett bestätigt']];
-const PUNKTE = {gruen: 2, gelb: 1, rot: 0};
-const score = p => KRIT.reduce((s, [k]) => s + (PUNKTE[p.ampel[k]] ?? 0), 0);
-const rot = p => KRIT.filter(([k]) => p.ampel[k] === 'rot').length;
 // Eure Wertung: bestimmt Gruppen, Reihenfolge und Pinfarbe. "raus" landet unten in der Liste "Aussortiert".
 const WERT = [['sehr gut', 'Favoriten', 'Favorit', 'var(--tent)'], ['gut', 'Gut', 'Gut', 'var(--lake)'], ['ok', 'Ok', 'Ok', '#8a9690']];
 const wert = p => WERT.find(([k]) => k === p.wertung);
 const AKTIV = P.filter(wert), RAUS = P.filter(p => !wert(p));
 // Gruppenüberschriften, Abzeichen und Legende nur, wenn es mehr als eine Gruppe gibt
 const MEHRERE = new Set(AKTIV.map(p => p.wertung)).size > 1;
-const landKurz = p => p.land.startsWith('Österreich') ? 'Österreich' : 'Deutschland';
-
-const KEY = 'zeltplaetze-filter';
-const leer = {pflicht: [], merk: [], q: '', land: '', sort: 'eignung'};
-let F = {...leer};
-try { F = {...leer, ...JSON.parse(localStorage.getItem(KEY) || '{}')}; } catch (e) {}
-const merken = () => { try { localStorage.setItem(KEY, JSON.stringify(F)); } catch (e) {} };
 
 const r = D.reise || {};
 if (r.anreise) document.getElementById('intro').insertAdjacentHTML('afterend', `<p><b>An- und Abreise:</b> ${esc(r.anreise)}</p>`);
 document.getElementById('facts').innerHTML = [r.zeitraum, r.personen, '1 Hütte · 1 Caddy · 3 Zelte'].filter(Boolean).map(t => `<span>${esc(t)}</span>`).join('');
 
-const chips = (id, list, key) => {
-  const el = document.getElementById(id);
-  el.innerHTML = list.map(([k, l]) => `<button type="button" class="chip" data-k="${k}" aria-pressed="${F[key].includes(k)}">${esc(l)}</button>`).join('');
-  el.addEventListener('click', e => {
-    const b = e.target.closest('.chip'); if (!b) return;
-    const k = b.dataset.k;
-    F[key] = F[key].includes(k) ? F[key].filter(x => x !== k) : [...F[key], k];
-    b.setAttribute('aria-pressed', F[key].includes(k));
-    update();
-  });
-};
-chips('f-pflicht', KRIT, 'pflicht');
-chips('f-merk', MERK, 'merk');
-const q = document.getElementById('q'), land = document.getElementById('land'), sort = document.getElementById('sort');
-q.value = F.q; land.value = F.land; sort.value = F.sort;
-q.addEventListener('input', () => { F.q = q.value; update(); });
-land.addEventListener('change', () => { F.land = land.value; update(); });
-sort.addEventListener('change', () => { F.sort = sort.value; update(); });
-document.getElementById('reset').addEventListener('click', () => {
-  F = {...leer}; q.value = ''; land.value = ''; sort.value = 'eignung';
-  document.querySelectorAll('.chip').forEach(b => b.setAttribute('aria-pressed', 'false'));
-  update();
-});
-
-const passt = p => {
-  if (F.pflicht.some(k => p.ampel[k] !== 'gruen')) return false;
-  if (F.merk.some(k => !p.merkmale[k])) return false;
-  if (F.land && landKurz(p) !== F.land) return false;
-  const t = F.q.trim().toLowerCase();
-  return !t || JSON.stringify(p).toLowerCase().includes(t);
-};
-const sortiert = () => [...AKTIV].sort((a, b) =>
-  F.sort === 'name' ? a.name.localeCompare(b.name, 'de') :
-  F.sort === 'nr' ? a.id - b.id : rot(a) - rot(b) || score(b) - score(a) || a.id - b.id);
+const sortiert = () => [...AKTIV].sort((a, b) => a.id - b.id);
 
 const liste = arr => arr && arr.length ? `<ul>${arr.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '<p>unbekannt</p>';
 const karte = p => {
@@ -261,20 +194,14 @@ const springe = id => {
 };
 document.getElementById('tafel').addEventListener('click', e => { const tr = e.target.closest('tr[data-id]'); if (tr) springe(+tr.dataset.id); });
 
-function update() {
-  merken();
-  const s = sortiert(), ok = new Set(s.filter(passt).map(p => p.id));
-  const zeile = p => `<tr class="row${ok.has(p.id) ? '' : ' aus'}" data-id="${p.id}"><td><span class="nr">${p.id}</span>${esc(p.name.replace(/^(Campingplatz|Camping) /, ''))}</td>${KRIT.map(([k]) => `<td><i class="dot ${p.ampel[k]}" title="${esc(p.ampel[k])}"></i></td>`).join('')}</tr>`;
+function zeichnen() {
+  const s = sortiert();
+  const zeile = p => `<tr class="row" data-id="${p.id}"><td><span class="nr">${p.id}</span>${esc(p.name.replace(/^(Campingplatz|Camping) /, ''))}</td>${KRIT.map(([k]) => `<td><i class="dot ${p.ampel[k]}" title="${esc(p.ampel[k])}"></i></td>`).join('')}</tr>`;
   const gruppen = WERT.map(([k, label, , f]) => ({label, f, alle: s.filter(p => p.wertung === k)})).filter(g => g.alle.length);
   document.getElementById('tafel').innerHTML = gruppen.map(g => (MEHRERE ?
     `<tr class="grp" style="--w:${g.f}"><th colspan="${KRIT.length + 1}"><i class="wdot"></i> ${esc(g.label)}</th></tr>` : '') + g.alle.map(zeile).join('')).join('');
-  const sicht = s.filter(p => ok.has(p.id));
-  document.getElementById('cards').innerHTML = sicht.length ? gruppen.map(g => {
-    const da = g.alle.filter(p => ok.has(p.id));
-    return da.length ? `<section class="gruppe" style="--w:${g.f}">${MEHRERE ? `<h2><i class="wdot"></i>${esc(g.label)} <small>${da.length}</small></h2>` : ''}<div class="cards">${da.map(karte).join('')}</div></section>` : '';
-  }).join('') : '<p class="leer">Kein Platz erfüllt alle gewählten Filter. Nimm einen Filter heraus.</p>';
-  document.getElementById('count').textContent = `${sicht.length} von ${AKTIV.length} Plätzen`;
-  Object.entries(pins).forEach(([id, m]) => m.getElement()?.firstElementChild?.classList.toggle('aus', !ok.has(+id)));
+  document.getElementById('cards').innerHTML = gruppen.map(g =>
+    `<section class="gruppe" style="--w:${g.f}">${MEHRERE ? `<h2><i class="wdot"></i>${esc(g.label)} <small>${g.alle.length}</small></h2>` : ''}<div class="cards">${g.alle.map(karte).join('')}</div></section>`).join('');
 }
 
 if (!MEHRERE) document.getElementById('wleg').remove();
@@ -286,7 +213,7 @@ else rausEl.remove();
 
 const reserve = D.reserve || [];
 document.getElementById('foot').innerHTML = (reserve.length ? `<h2 style="font-size:24px;color:var(--ink)">Reserve, nur grob geprüft</h2><ul>${reserve.map(x => `<li><a href="${esc(x.website)}" target="_blank" rel="noopener">${esc(x.name)}</a>, ${esc(x.ort)}: ${esc(x.grund)}</li>`).join('')}</ul>` : '') + `Stand ${esc(D.stand)}. Verworfen: ${(D.verworfen || []).map(v => `${esc(v.name)} (${esc(v.gruende.join(', '))})`).join('; ')}. Preise meist 2026 oder älter, für 2027 per Anfrage bestätigen. Fotos stammen von den Homepages der Plätze.`;
-update();
+zeichnen();
 }
 </script>
 </body>

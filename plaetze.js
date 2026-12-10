@@ -575,7 +575,7 @@ const DATEN = {
     "hinweis": "Juli = Hauptsaison; Badino 2–6 € Eintritt"
    },
    "anzahlung_storno": "Vorauszahlung Pflicht, Anzahlung wird nicht erstattet; Höhe unbekannt",
-   "foto_url": "https://impro.usercontent.one/appid/oneComWsb/domain/camping-vorderhornbach.at/media/camping-vorderhornbach.at/onewebmedia/Campingfront___serialized1.jpg?etag=%22ee4950-5eaea0fc%22&sourceContentType=image%2Fpng&quality=80",
+   "foto_url": "https://camping-vorderhornbach.at/onewebmedia/Campingfront.jpg",
    "fazit": "Sanitär neu und gelobt, Naturbad und Spielangebot gut. Zusammenstehen ist online nicht geklärt, Hütten sind einfach – nur wenn eine Anfrage nebeneinanderliegende Plätze bestätigt.",
    "offene_fragen": [
     "Können wir eine Hütte, einen Caddy-Stellplatz und 3 Zeltplätze fest nebeneinander reservieren, oder einen Teil der Zeltwiese für uns?",
@@ -1124,7 +1124,7 @@ const DATEN = {
     "hinweis": "Preise 2025 aus archivierter Preisliste, 2026/27 deutlich teurer; gilt als teuer"
    },
    "anzahlung_storno": "Anzahlung binnen 7 Tagen (im Juli/August bis 50 %). Storno bis 28 Tage vorher 15 %, 27–7 Tage 45 %, 6–1 Tage 75 %, Anreisetag 90 %, danach 100 %.",
-   "foto_url": "",
+   "foto_url": "https://www.falkensteinercamping.com/media/grubhof-camping-almdorf-lofer-steinbergblick-3.jpg",
    "fazit": "Naturnahe Zeltwiese am Fluss mit Familienbereich, Caddy darf mit, Sanitär top, Chalet mit Bad und Babybett. Platzzuweisung vor Ort – Zusammenstehen schriftlich zusagen lassen; teuer und kaum Schatten.",
    "offene_fragen": [
     "Können Sie 3 Zelte und den VW Caddy für 18.–26.07.2027 verbindlich zusammen im Familienbereich der Saalachwiese einplanen und das schriftlich bestätigen?",
@@ -1543,7 +1543,7 @@ const DATEN = {
     "hinweis": "Preisliste 2027 bereits online"
    },
    "anzahlung_storno": "Zeltplätze 50 € je Einheit (bei Storno einbehalten). Varia Home 25 % Anzahlung; Storno bis 6 Wochen vorher 25 %, 4–6 Wochen 50 %, 1–4 Wochen 75 %, danach 100 %.",
-   "foto_url": "",
+   "foto_url": "https://www.gitzenweiler-hof.de/images/content/stellplatz_zeltwiese.jpg",
    "fazit": "Stark bei Kindern (Ponyhof, Animation) und Unterkunft (Varia Home mit Bad und Babybett). Kritisch: Zusammenstehen wird nicht garantiert, Caddy und Zelte stehen in getrennten Bereichen und die Unterkunft weit weg – ohne schriftliche Zusage praktisch K.-o.",
    "offene_fragen": [
     "Können Sie schriftlich zusagen, dass die 3 Zelte und der VW Caddy nebeneinander stehen, z. B. alle zusammen auf der Fahrzeugmixwiese?",
