@@ -124,7 +124,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const KRIT = [['zusammen','Zusammen stehen'],['sanitaer','Sanitär'],['kinder','Kinder'],['unterkunft','Unterkunft'],['naturnah','Naturnah']];
 const MERK = [['am_wasser','Zelte am Wasser'],['schatten','Zelte unter Bäumen'],['badestelle','Baden am Platz'],['spielplatz','Spielplatz'],['tiere','Tiere'],['animation','Kinderanimation'],['restaurant','Restaurant'],['laden','Laden / Brötchen'],['hunde','Hunde erlaubt'],['unterkunft_mit_bad','Unterkunft mit Bad'],['babybett','Babybett bestätigt']];
 // Eure Wertung: bestimmt Gruppen, Reihenfolge und Pinfarbe. "raus" landet unten in der Liste "Aussortiert".
-const WERT = [['sehr gut', 'Favoriten', 'Favorit', 'var(--tent)'], ['gut', 'Gut', 'Gut', 'var(--lake)'], ['ok', 'Ok', 'Ok', '#8a9690']];
+const WERT = [['sehr gut', 'Favoriten', 'Favorit', 'var(--tent)'], ['gut', 'Gut', 'Gut', 'var(--lake)'], ['ok', 'Ok', 'Ok', '#8a9690'], ['neu', 'Neue Vorschläge (noch nicht bewertet)', 'Neu', '#7a5bb5']];
 const wert = p => WERT.find(([k]) => k === p.wertung);
 const AKTIV = P.filter(wert), RAUS = P.filter(p => !wert(p));
 // Gruppenüberschriften, Abzeichen und Legende nur, wenn es mehr als eine Gruppe gibt

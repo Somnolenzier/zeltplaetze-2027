@@ -1722,6 +1722,408 @@ const DATEN = {
    "status": "raus",
    "notizen": "Keine Zeltwiese.",
    "wertung": "raus"
+  },
+  {
+   "id": 13,
+   "von": "Claude-Suche",
+   "link": "https://www.google.com/maps/search/?api=1&query=Naturcamping+Waldbad+Isny",
+   "name": "Naturcamping Waldbad Isny",
+   "ort": "Isny im Allgäu (Lohbauerstraße 61, 88316)",
+   "land": "Deutschland",
+   "region": "Allgäu (württembergisches Allgäu, Adelegg)",
+   "lat": 47.6778,
+   "lon": 10.0298,
+   "website": "https://www.waldbad-isny.de/camp/camping",
+   "email": "booking@waldbad-isny.de",
+   "telefon": "+49 7562 2389",
+   "bewertungen": [
+    {
+     "portal": "camping.info",
+     "note": "4,1/5 (Familien mit Kindern unter 6: 4,7)",
+     "anzahl": 32
+    },
+    {
+     "portal": "PiNCAMP (ADAC)",
+     "note": "8,5/10",
+     "anzahl": 15
+    },
+    {
+     "portal": "ACSI/Eurocampings",
+     "note": "8,5/10",
+     "anzahl": 605
+    },
+    {
+     "portal": "park4night",
+     "note": "4,0/5",
+     "anzahl": 61
+    },
+    {
+     "portal": "Campercontact",
+     "note": "3,8/5",
+     "anzahl": 34
+    }
+   ],
+   "saison_offen_juli": "ja (ca. 25.03.–04.10.2027, Zeitraum im Buchungstool schon buchbar)",
+   "zusammen": {
+    "stellplaetze_reservierbar": "nein",
+    "gruppenflaeche": "nein",
+    "details": "Die Zeltwiese ist inzwischen in Parzellen aufgeteilt (Small bis X-Large 4×8 m, auf XL dürfen mehrere Zelte). Bestimmte Platznummern werden aber nie zugesagt, nebeneinander nicht garantiert. Gruppen ab 8 Personen müssen per Mail anfragen. Der Caddy darf nicht auf die Zeltwiese, sondern muss auf die Stellplatzseite jenseits des Sees (ca. 150–300 m). Die Blockhütte liegt direkt neben der Zeltwiese."
+   },
+   "mietunterkunft": {
+    "vorhanden": "ja",
+    "arten": "Blockhütte (bis 4 P., Dusche/WC, Küchenzeile, Veranda, 10–40 m vom See, am Waldrand neben der Zeltwiese); Tiny-Ferienhaus (19.–26.07. belegt); FeWo nur für Erwachsene",
+    "babybett": "unbekannt",
+    "preis": "Blockhütte 19.–26.07.2027 laut Buchungstool 1.426 € inkl. Endreinigung, zzgl. Bettwäsche 15 €/P., Kurtaxe, 150 € Kaution",
+    "details": "Am 10.12.2026 war für 19.–26.07. eine Blockhütte frei. Anreise ab 15 Uhr."
+   },
+   "sanitaer": {
+    "eindruck": "mittel",
+    "aus_bewertungen": "Meist sauber, aber knapp und älter: 2025/26 Kritik an zu wenigen Duschen/WCs, Wartezeiten, Warmwasser dauert. Zwei beheizte Gebäude, keins direkt an der Zeltwiese (ADAC Sanitär 4,2/5)."
+   },
+   "kinder": {
+    "eindruck": "mittel",
+    "angebote": [
+     "Naturbadesee mit flachem Nichtschwimmerbereich, für Gäste kostenlos",
+     "kleiner Spielplatz",
+     "große Familienspielwiese 2 Gehminuten",
+     "SUP-Verleih",
+     "Events: Yoga, Töpfern, Kinoabend",
+     "keine Animation"
+    ]
+   },
+   "naturnah": {
+    "ampel": "gruen",
+    "grund": "Eigene autofreie Zeltwiese am Westufer des Natursees vor dem Waldrand, Wohnmobile getrennt auf der Ostseite. Waldlichtung mit altem Baumbestand."
+   },
+   "kuer": {
+    "baeume_schatten": "teilweise, Zelte am Waldrand unter großen Bäumen, Wiese selbst offen",
+    "am_wasser": "ja, Zeltwiese direkt am Uferweg des Badesees"
+   },
+   "lage": {
+    "wasser": "eigener Natur-Badesee mit Quellwasser",
+    "berge": "Adelegg, Allgäuer Alpen 30–50 km",
+    "ausfluege": "Isny-Altstadt 1,3 km zu Fuß, Wangen, Lindau/Bodensee, Wandern in der Adelegg"
+   },
+   "ausstattung": {
+    "strom": "an manchen Zeltparzellen, dazubuchen",
+    "hunde": "ja, 6 €/Tag",
+    "laden_broetchen": "24-h-Automat, Brötchen vorbestellen, Supermarkt 1 km",
+    "restaurant": "Café & Bar mit kleiner Karte",
+    "pool": "nein (Natursee)",
+    "badestelle": "ja",
+    "wlan": "kostenpflichtig, nicht auf der Zeltwiese; schlechter Mobilfunk",
+    "spielplatz": "ja, klein"
+   },
+   "preise": {
+    "stellplatz": "Buchungstool 2027, je inkl. 2 Personen: Classic-Stellplatz (Caddy) 8 N. 408 €; Zeltparzelle X-Large 8 N. 704 €, Large 7 N. 490 €, Medium 8 N. 400 €",
+    "erwachsener": "Aufpreis je weitere Person unbekannt",
+    "kind": "unbekannt (Babys kosten laut Bericht etwas)",
+    "kurbeitrag": "2 € Erw., 1 € 16–18 J., unter 16 frei",
+    "hinweis": "Grob für alle: Caddy 408 + XL 704 + Large 490 + Blockhütte 1.426 = ca. 3.030 € ohne weitere Personen und Kurtaxe. Gilt als teuer seit Pächterwechsel 2025."
+   },
+   "anzahlung_storno": "50 % Anzahlung sofort, Rest bei Anreise. Storno bis 31 Tage vorher 50 %, danach 100 %. Kein Widerrufsrecht. Auskünfte per Mail/Telefon laut AGB eventuell KI-gestützt und unverbindlich – Zusagen schriftlich geben lassen.",
+   "foto_url": "https://static.wixstatic.com/media/f71741_87620fabf35e41809b50a8299b4f4208~mv2.jpg",
+   "fazit": "Sehr naturnah: autofreie Zeltwiese am Badesee vor dem Wald, Blockhütte mit Bad direkt daneben noch frei. Aber der Caddy muss auf die andere Seeseite, Platznummern werden nie zugesagt, und das Sanitär ist knapp.",
+   "offene_fragen": [
+    "Wir sind eine Familie mit 14 Personen inkl. Baby. Können Sie unsere Zeltparzellen (18.–26.07. und 19.–26.07.) verbindlich nebeneinander und neben der Blockhütte zuteilen?",
+    "Reicht eine X-Large-Parzelle für ein großes 4-Personen-Zelt plus Kuppelzelt, und kann das zweite große Zelt ab 19.07. direkt daneben stehen?",
+    "Gibt es für unseren VW Caddy (Schlafen/Kochen) einen Stellplatz nah an der Zeltwiese, z. B. am Parkplatz bei den Blockhäusern?",
+    "Was kostet jede weitere Person je Platz (Erwachsene, Kinder, Baby)?",
+    "Gibt es in der Blockhütte ein Reisebett und einen Hochstuhl?",
+    "Wie viel Schatten haben die Parzellen am Waldrand, und welche liegen direkt am Ufer?",
+    "Wo parken die übrigen Autos, und kostet das etwas?"
+   ],
+   "quellen": [
+    "https://www.waldbad-isny.de/camp/camping",
+    "https://www.waldbad-isny.de/camp/unterkuenfte/blockhuette",
+    "https://www.waldbad-isny.de/faq",
+    "https://static.wixstatic.com/media/b87815_6127b5a1b4c04a46b90437ff80584fec~mv2.png",
+    "https://www.camping.info/de/campingplatz/waldbad-camping-isny-gmbh",
+    "https://park4night.com/de/place/75498"
+   ],
+   "ampel": {
+    "zusammen": "gelb",
+    "sanitaer": "gelb",
+    "kinder": "gelb",
+    "unterkunft": "gruen",
+    "naturnah": "gruen"
+   },
+   "kurz": "Autofreie Zeltwiese am Natur-Badesee vor dem Waldrand, Blockhütte mit Bad direkt daneben – aber der Caddy steht auf der anderen Seeseite.",
+   "merkmale": {
+    "am_wasser": true,
+    "schatten": true,
+    "badestelle": true,
+    "spielplatz": true,
+    "tiere": false,
+    "animation": false,
+    "restaurant": true,
+    "laden": true,
+    "hunde": true,
+    "unterkunft_mit_bad": true,
+    "babybett": false
+   },
+   "status": "noch nicht angefragt",
+   "notizen": "",
+   "wertung": "sehr gut"
+  },
+  {
+   "id": 14,
+   "von": "Claude-Suche",
+   "link": "https://www.google.com/maps/search/?api=1&query=Camping+Seem%C3%BChle+K%C3%B6ssen",
+   "name": "Camping Seemühle",
+   "ort": "Kössen am Walchsee (Am See 3, 6345)",
+   "land": "Österreich (Tirol)",
+   "region": "nördliche Alpen (Kaiserwinkl, am Zahmen Kaiser)",
+   "lat": 47.6492,
+   "lon": 12.3408,
+   "website": "https://www.camping-seemuehle.at/",
+   "email": "info@camping-seemuehle.at",
+   "telefon": "+43 680 1448411",
+   "bewertungen": [
+    {
+     "portal": "camping.info",
+     "note": "4,6/5 (Zelturlauber 4,9, Ruhe 4,9)",
+     "anzahl": 10
+    },
+    {
+     "portal": "Campercontact",
+     "note": "3/5",
+     "anzahl": 1
+    }
+   ],
+   "saison_offen_juli": "ja (01.05.–12.09.2027, Hauptsaison)",
+   "zusammen": {
+    "stellplaetze_reservierbar": "ja",
+    "gruppenflaeche": "ja",
+    "details": "Reservierung per Anfrage, Platzwünsche nach Möglichkeit. Laut Platzplan 2026 drei Bereiche: eine eigene unparzellierte Zeltwiese am Wasser (Autos auf dem Parkplatz daneben), ein vom übrigen Platz getrennter Bereich für Gruppen jenseits des Seebachs mit Bäumen, Strom und Platz für Autos – dort dürfte der Caddy neben den Zelten stehen –, und parzellierte Plätze. Gruppen bekommen ein individuelles Angebot. Vom Gruppenbereich sind es 200–250 m zum Waschhaus."
+   },
+   "mietunterkunft": {
+    "vorhanden": "nein, aber in Gehweite",
+    "arten": "Keine am Platz. Nächste: Pension Essbaum (Am See 17, ca. 300 m), 5 Appartements mit Duschbad und Balkon, meist Seeblick; weitere: Haus Gasser, Hotel Seehof, Ferienhaus Sonnhof (ganzes Haus bis 18 P.)",
+    "babybett": "unbekannt",
+    "preis": "Essbaum Sommer: 73–78 €/Nacht für 2 P. + 50 € Endreinigung + Ortstaxe – 7 N. ab 19.07. ca. 620–650 €",
+    "details": "Essbaum: Baby vermutlich frei (Kind erst ab 2 J. 25 €), keine Haustiere; Storno laut Portal 100 % ab 30 Tagen vorher."
+   },
+   "sanitaer": {
+    "eindruck": "mittel",
+    "aus_bewertungen": "Ein Waschhaus mit 7 WC und 6 Duschen, kostenlos warm, laut Betreiber kürzlich renoviert und zweimal täglich gereinigt. Gäste: 'klein und in die Jahre gekommen, aber sehr sauber' (07/2025). Im Sommer Wartezeit möglich."
+   },
+   "kinder": {
+    "eindruck": "wenig",
+    "angebote": [
+     "Naturschwimmbad im gestauten Walchsee-Arm direkt am Platz (20–25 °C)",
+     "Baden im Seebach, Lagerfeuer am Wildbach",
+     "Kanu, SUP, Boote",
+     "Walchsee-Strand mit Spielplatz ca. 5 Gehminuten",
+     "keine Animation, kein Spielplatz am Platz"
+    ]
+   },
+   "naturnah": {
+    "ampel": "gruen",
+    "grund": "Naturcampingplatz ohne Animation, Plätze durch Bäume und Haselsträucher getrennt. Eigene Zeltwiese am Wasser und ein getrennter Gruppenbereich, weit weg von den Wohnmobil- und Dauercamper-Zonen."
+   },
+   "kuer": {
+    "baeume_schatten": "ja, Gruppenbereich und Zeltwiese mit Bäumen, Zonen B/G schattig",
+    "am_wasser": "ja, Zeltwiese mit Plätzen am gestauten Seearm, Gruppenbereich am Seebach"
+   },
+   "lage": {
+    "wasser": "Seebach durch den Platz, Naturschwimmbad im Seearm, Walchsee 400 m",
+    "berge": "am Fuß des Zahmen Kaisers, 660 m",
+    "ausfluege": "Walchsee, Kössen, Radtouren, Reiten, Minigolf, Hallenbad Reit im Winkl, Kufstein 20 km"
+   },
+   "ausstattung": {
+    "strom": "ja, 4,80 €/Nacht",
+    "hunde": "ja, 7,50 €/Nacht",
+    "laden_broetchen": "kein Laden, Brötchenservice unklar, Supermarkt 0,7 km",
+    "restaurant": "Gasthof Bad Seemühle nebenan (Sommer)",
+    "pool": "nein (Naturschwimmbad)",
+    "badestelle": "ja",
+    "wlan": "nein",
+    "spielplatz": "nein (am Walchsee-Strand)"
+   },
+   "preise": {
+    "stellplatz": "13,60 €/Nacht je Zelt/Fahrzeug (am Wasser 18,60 €); Gruppen individuelles Angebot",
+    "erwachsener": "13,00 €",
+    "kind": "7,10 € (4–12 J.), unter 4 vermutlich frei",
+    "kurbeitrag": "3,90 € ab 15 J.",
+    "hinweis": "Preise 2027 laut Website. Nur Barzahlung."
+   },
+   "anzahlung_storno": "80 % Anzahlung bei Buchung. Storno bis 21 Tage vorher: alles zurück außer 50 € Gebühr; danach keine Rückerstattung. Verschieben in derselben Saison möglich.",
+   "foto_url": "https://www.camping-seemuehle.at/images/Zelte_Koessen.jpg",
+   "fazit": "Kleiner, ruhiger Naturplatz mit Zeltwiese am Wasser und getrenntem Gruppenbereich, in dem der Caddy bei den Zelten stehen darf – beide Pflichtkriterien gut erfüllt. Schwächen: kleines älteres Sanitärhaus mit weitem Weg, kein Spielplatz und keine Unterkunft am Platz; Eltern mit Baby in der Pension Essbaum 300 m entfernt.",
+   "offene_fragen": [
+    "Können wir vom 18.07. bis 26.07.2027 den Gruppenbereich (oder einen zusammenhängenden Teil der Zeltwiese) für 3 Zelte und den VW Caddy reservieren, das zweite 4-Personen-Zelt erst ab 19.07.?",
+    "Darf der Caddy als Schlaffahrzeug direkt neben den Zelten stehen?",
+    "Wie wird der Gruppenbereich berechnet? Bitte ein Angebot für 14 Personen inkl. Baby.",
+    "Gibt es im Gruppenbereich Schatten, Strom und Wasser, und wie weit ist es zum Waschhaus?",
+    "Sind Lagerfeuer am Bach erlaubt?",
+    "Haben Sie selbst Zimmer, oder empfehlen Sie eine Ferienwohnung mit Bad und Babybett in der Nähe?",
+    "An Pension Essbaum: Ist ein Appartement vom 19.–26.07.2027 frei, was kostet es 2027, und gibt es ein Babybett?"
+   ],
+   "quellen": [
+    "https://www.camping-seemuehle.at/de/preise",
+    "https://www.camping-seemuehle.at/de/dauercamping-a-gruppen",
+    "https://www.camping-seemuehle.at/images/camping-seemuehle-platzplan-2026.jpg",
+    "https://www.camping-seemuehle.at/de/agb",
+    "https://www.camping.info/en/campsite/camping-seemuhle/reviews",
+    "https://www.ferienwohnungen-am-walchsee.com/ferienwohnung-preise/"
+   ],
+   "ampel": {
+    "zusammen": "gruen",
+    "sanitaer": "gelb",
+    "kinder": "gelb",
+    "unterkunft": "gelb",
+    "naturnah": "gruen"
+   },
+   "kurz": "Kleiner Naturplatz am Walchsee mit Zeltwiese am Wasser und eigenem Gruppenbereich unter Bäumen; Unterkunft für die Eltern 300 m entfernt.",
+   "merkmale": {
+    "am_wasser": true,
+    "schatten": true,
+    "badestelle": true,
+    "spielplatz": false,
+    "tiere": false,
+    "animation": false,
+    "restaurant": true,
+    "laden": false,
+    "hunde": true,
+    "unterkunft_mit_bad": false,
+    "babybett": false
+   },
+   "status": "raus",
+   "notizen": "Dort waren wir 2026 schon – schön naturnah, aber diesmal etwas Neues.",
+   "wertung": "raus"
+  },
+  {
+   "id": 15,
+   "von": "Claude-Suche",
+   "link": "https://www.google.com/maps/search/?api=1&query=Almcamp+Schatzlm%C3%BChle+Scharnstein",
+   "name": "Almcamp Schatzlmühle",
+   "ort": "Scharnstein (Viechtwang 1a, 4644)",
+   "land": "Österreich (Oberösterreich)",
+   "region": "Alpenrand (Almtal, Traunsee-Almtal)",
+   "lat": 47.9159,
+   "lon": 13.9737,
+   "website": "https://www.almcamp.at/de/",
+   "email": "office@almcamp.at",
+   "telefon": "+43 7615 20269",
+   "bewertungen": [
+    {
+     "portal": "camping.info",
+     "note": "4,5/5",
+     "anzahl": 19
+    },
+    {
+     "portal": "park4night",
+     "note": "4,7/5",
+     "anzahl": 32
+    },
+    {
+     "portal": "PiNCAMP (ADAC)",
+     "note": "9,5/10",
+     "anzahl": 6
+    }
+   ],
+   "saison_offen_juli": "ja (März bis Ende Oktober)",
+   "zusammen": {
+    "stellplaetze_reservierbar": "ja",
+    "gruppenflaeche": "ja",
+    "details": "Eigene, unparzellierte Zeltwiese mit 5.000 m² am Waldrand, ausdrücklich auch für Gruppen gedacht. Dort steht ein altes Sägegebäude mit Sitzplätzen, Kühlschränken und Strom, dazu Grill- und Lagerfeuerstellen. Reservierung per Anfrage. Ob der Caddy auf die Zeltwiese darf, ist offen (alter Plan zeigt einen Parkplatz an der Zufahrt). Möglich, dass im Juli auch ein Zeltlager einer anderen Gruppe dort ist."
+   },
+   "mietunterkunft": {
+    "vorhanden": "nein, aber in Gehweite",
+    "arten": "Am Platz nur 2 Schlaffässer ohne Bad (die Mobilheime stehen nicht mehr auf der Homepage). Mit Bad: Alpenhof Almtal, 2 Ferienwohnungen am anderen Alm-Ufer, ca. 7 Gehminuten",
+    "babybett": "ja (Alpenhof: Gitterbett, Babybadewanne, Hochstuhl kostenlos)",
+    "preis": "Alpenhof Hauptsaison 2027: 77–84 €/Nacht + 50 € Endreinigung – 7 N. ab 19.07. ca. 590–640 €",
+    "details": "Alpenhof: Fam. Pfingstmann, info@alpenhof-almtal.at, Spielwiese und Spielplatz, keine Haustiere."
+   },
+   "sanitaer": {
+    "eindruck": "gut",
+    "aus_bewertungen": "Meist sauber und beheizt, neue Anlage mit barrierefreiem Bad (2024), Familiendusche mit Wickelauflage. Kritik: Duschen klein und bei Vollbelegung zu wenige. 50–150 m von der Zeltwiese."
+   },
+   "kinder": {
+    "eindruck": "viel",
+    "angebote": [
+     "Abenteuerspielplatz",
+     "Spielzimmer mit Spielen, Bastelsachen, Kicker",
+     "Baden und Spielen auf Sand- und Schotterbänken der Alm (kalt)",
+     "Lagerfeuer an der Alm",
+     "Kanu, Tischtennis, Basketball",
+     "in der Nähe: Freibad, Tiefseilgarten, Badesee, Cumberland Wildpark"
+    ]
+   },
+   "naturnah": {
+    "ampel": "gruen",
+    "grund": "Eigene Zeltwiese getrennt von den Wohnmobilplätzen, umgeben von Bäumen und von außen kaum einsehbar, mit direktem Zugang zur Alm. Einschränkungen: 2019 standen autarke Wohnmobile mit auf der Wiese; die Almtalbahn fährt etwa halbstündlich ab 6 Uhr in 50–200 m Entfernung und pfeift am Bahnübergang; gegenüber am Ufer liegt eine Kläranlage (in Bewertungen nie erwähnt)."
+   },
+   "kuer": {
+    "baeume_schatten": "ja, Waldrand und schattige Plätze unter Bäumen",
+    "am_wasser": "ja, Zeltwiese mit direktem Zugang zur glasklaren Alm"
+   },
+   "lage": {
+    "wasser": "Alm direkt am Platz, Almsee 15 Min., Traunsee 20–25 Min.",
+    "berge": "Almtal am Rand des Toten Gebirges, Kasberg, Traunstein",
+    "ausfluege": "Almsee, Cumberland Wildpark Grünau, Traunsee/Gmunden, Kasberg-Rodelbahn, Wels"
+   },
+   "ausstattung": {
+    "strom": "ja, im Preis enthalten",
+    "hunde": "ja, 4 €/Tag",
+    "laden_broetchen": "kleiner Shop, Semmeln auf Vorbestellung",
+    "restaurant": "Gasthaus Schatzlmühle mit Gastgarten an der Alm",
+    "pool": "nein (Freibad 2 km)",
+    "badestelle": "ja, Alm",
+    "wlan": "gratis",
+    "spielplatz": "ja"
+   },
+   "preise": {
+    "stellplatz": "2026 Hauptsaison: Zeltplatz 44,50 €/Nacht für 2 Personen inkl. Strom und Abgaben",
+    "erwachsener": "11,50 €",
+    "kind": "8,00 € (ab 3 J.)",
+    "kurbeitrag": "2,40 € Erw., Kinder bis 15 frei",
+    "hinweis": "Preise 2027 noch nicht veröffentlicht. Grob für Caddy + 3 Zelte: 1.400–1.800 €."
+   },
+   "anzahlung_storno": "Keine Anzahlung, keine Stornogebühr. Alpenhof: Storno nach österreichischen Hotel-AGB.",
+   "foto_url": "https://www.almcamp.at/assets/Luftbildaufnahme-nZq5HFwj.webp",
+   "fazit": "Naturnaher Familienplatz mit abgeschirmter Gruppen-Zeltwiese am Waldrand direkt an der Alm, viel für Kinder und keine Anzahlung oder Stornogebühr. Haken: Bahnlinie mit Pfeifen ab 6 Uhr, keine Unterkunft mit Bad am Platz (Ferienwohnung mit Babybett 7 Gehminuten entfernt), und ob der Caddy mit auf die Wiese darf, ist offen.",
+   "offene_fragen": [
+    "Darf unser VW Caddy (Schlafen/Kochen) direkt bei den Zelten auf der Zeltwiese stehen?",
+    "Wie wird abgerechnet: zählt jedes Zelt als eigener Zeltplatz, oder gibt es einen Gruppenpreis für 14 Personen?",
+    "Ist vom 18.–26.07.2027 ein Zeltlager einer anderen Gruppe auf der Zeltwiese gebucht?",
+    "Können wir eine Ecke mit Schatten nahe an der Alm reservieren, möglichst weit weg vom Bahnübergang?",
+    "Werden die Mobilheime noch vermietet, und haben sie ein eigenes Bad?",
+    "Dürfen wir das Sägegebäude bei Regen mitnutzen?",
+    "An Alpenhof: Ist eine Ferienwohnung vom 19.–26.07.2027 frei?"
+   ],
+   "quellen": [
+    "https://www.almcamp.at/de/camping/zeltplatz/",
+    "https://www.almcamp.at/de/preise/",
+    "https://www.camping.info/de/campingplatz/camping-schatzlmuhle/bewertungen",
+    "https://park4night.com/de/place/97721",
+    "https://www.alpenhof-almtal.at/index.php/de/wohnung1-de"
+   ],
+   "ampel": {
+    "zusammen": "gruen",
+    "sanitaer": "gruen",
+    "kinder": "gruen",
+    "unterkunft": "gelb",
+    "naturnah": "gruen"
+   },
+   "kurz": "Abgeschirmte Gruppen-Zeltwiese am Waldrand direkt an der glasklaren Alm, viel für Kinder – aber eine Bahnlinie pfeift ab 6 Uhr.",
+   "merkmale": {
+    "am_wasser": true,
+    "schatten": true,
+    "badestelle": true,
+    "spielplatz": true,
+    "tiere": false,
+    "animation": false,
+    "restaurant": true,
+    "laden": true,
+    "hunde": true,
+    "unterkunft_mit_bad": false,
+    "babybett": false
+   },
+   "status": "noch nicht angefragt",
+   "notizen": "",
+   "wertung": "sehr gut"
   }
  ],
  "reserve": [
@@ -1772,6 +2174,30 @@ const DATEN = {
    "ort": "Heiterwang (Tirol)",
    "website": "https://www.camping-heiterwangersee.at",
    "grund": "naturbelassene Wiese unter Laubbäumen am See; wenig für Kinder, Unterkunft eher Hotelzimmer"
+  },
+  {
+   "name": "Camping Zellersee",
+   "ort": "Schleching (Chiemgau)",
+   "website": "https://camping-zellersee.de/",
+   "grund": "Zeltwiese zwischen See und Bach, Wildcamping-Gefühl; Gruppen nur bis 3 Plätze / 12 Personen, Hütte ohne Bad"
+  },
+  {
+   "name": "Lechtal Camping Rudi",
+   "ort": "Häselgehr (Tirol)",
+   "website": "https://www.lechtal-camping-rudi.at/",
+   "grund": "autofreie Zeltwiese zwischen Bach und Lech; freie Platzwahl, Ballspielverbot, Hütten ohne Bad"
+  },
+  {
+   "name": "Camping Aach",
+   "ort": "Oberstaufen (Allgäu)",
+   "website": "https://www.camping-aach.de/",
+   "grund": "Zeltwiese und FeWo mit Babybett; Hanglage, kein Wasser am Platz"
+  },
+  {
+   "name": "Campingplatz Wertach",
+   "ort": "Wertach (Allgäu)",
+   "website": "https://www.camping-wertach.de/",
+   "grund": "große und kleine Zeltwiese getrennt von den Stellplätzen; nicht genauer geprüft"
   }
  ]
 };
