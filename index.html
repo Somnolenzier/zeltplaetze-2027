@@ -154,6 +154,8 @@ const rot = p => KRIT.filter(([k]) => p.ampel[k] === 'rot').length;
 const WERT = [['sehr gut', 'Favoriten', 'Favorit', 'var(--tent)'], ['gut', 'Gut', 'Gut', 'var(--lake)'], ['ok', 'Ok', 'Ok', '#8a9690']];
 const wert = p => WERT.find(([k]) => k === p.wertung);
 const AKTIV = P.filter(wert), RAUS = P.filter(p => !wert(p));
+// Gruppenüberschriften, Abzeichen und Legende nur, wenn es mehr als eine Gruppe gibt
+const MEHRERE = new Set(AKTIV.map(p => p.wertung)).size > 1;
 const landKurz = p => p.land.startsWith('Österreich') ? 'Österreich' : 'Deutschland';
 
 const KEY = 'zeltplaetze-filter';
@@ -208,7 +210,7 @@ const karte = p => {
   const [, , wLabel, wFarbe] = wert(p);
   return `<article class="card" id="platz-${p.id}" style="--w:${wFarbe}">
   <div class="ph">${p.foto_url ? `<img src="${esc(p.foto_url)}" alt="Foto ${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}
-    <span class="nr">${p.id}</span><span class="von">von ${esc(p.von)}</span><span class="st">${esc(p.status)}</span><span class="wt">${esc(wLabel)}</span></div>
+    <span class="nr">${p.id}</span><span class="von">von ${esc(p.von)}</span><span class="st">${esc(p.status)}</span>${MEHRERE ? `<span class="wt">${esc(wLabel)}</span>` : ''}</div>
   <div class="body">
     <div><h3>${esc(p.name)}</h3><div class="ort">${esc(p.ort)} · ${esc(p.region)}</div></div>
     ${p.notizen ? `<p class="notiz"><b>Eure Notiz:</b> ${esc(p.notizen)}</p>` : ''}
@@ -264,18 +266,19 @@ function update() {
   const s = sortiert(), ok = new Set(s.filter(passt).map(p => p.id));
   const zeile = p => `<tr class="row${ok.has(p.id) ? '' : ' aus'}" data-id="${p.id}"><td><span class="nr">${p.id}</span>${esc(p.name.replace(/^(Campingplatz|Camping) /, ''))}</td>${KRIT.map(([k]) => `<td><i class="dot ${p.ampel[k]}" title="${esc(p.ampel[k])}"></i></td>`).join('')}</tr>`;
   const gruppen = WERT.map(([k, label, , f]) => ({label, f, alle: s.filter(p => p.wertung === k)})).filter(g => g.alle.length);
-  document.getElementById('tafel').innerHTML = gruppen.map(g =>
-    `<tr class="grp" style="--w:${g.f}"><th colspan="${KRIT.length + 1}"><i class="wdot"></i> ${esc(g.label)}</th></tr>${g.alle.map(zeile).join('')}`).join('');
+  document.getElementById('tafel').innerHTML = gruppen.map(g => (MEHRERE ?
+    `<tr class="grp" style="--w:${g.f}"><th colspan="${KRIT.length + 1}"><i class="wdot"></i> ${esc(g.label)}</th></tr>` : '') + g.alle.map(zeile).join('')).join('');
   const sicht = s.filter(p => ok.has(p.id));
   document.getElementById('cards').innerHTML = sicht.length ? gruppen.map(g => {
     const da = g.alle.filter(p => ok.has(p.id));
-    return da.length ? `<section class="gruppe" style="--w:${g.f}"><h2><i class="wdot"></i>${esc(g.label)} <small>${da.length}</small></h2><div class="cards">${da.map(karte).join('')}</div></section>` : '';
+    return da.length ? `<section class="gruppe" style="--w:${g.f}">${MEHRERE ? `<h2><i class="wdot"></i>${esc(g.label)} <small>${da.length}</small></h2>` : ''}<div class="cards">${da.map(karte).join('')}</div></section>` : '';
   }).join('') : '<p class="leer">Kein Platz erfüllt alle gewählten Filter. Nimm einen Filter heraus.</p>';
   document.getElementById('count').textContent = `${sicht.length} von ${AKTIV.length} Plätzen`;
   Object.entries(pins).forEach(([id, m]) => m.getElement()?.firstElementChild?.classList.toggle('aus', !ok.has(+id)));
 }
 
-document.getElementById('wleg').innerHTML = 'Eure Wertung: ' + WERT.map(([, l, , f]) => `<span><i class="wdot" style="--w:${f};vertical-align:middle;margin-right:4px"></i>${esc(l)}</span>`).join('');
+if (!MEHRERE) document.getElementById('wleg').remove();
+else document.getElementById('wleg').innerHTML = 'Eure Wertung: ' + WERT.map(([, l, , f]) => `<span><i class="wdot" style="--w:${f};vertical-align:middle;margin-right:4px"></i>${esc(l)}</span>`).join('');
 const rausEl = document.getElementById('raus');
 if (RAUS.length) rausEl.innerHTML = `<summary>Aussortiert (${RAUS.length})</summary><ul>${RAUS.map(p =>
   `<li><span class="nr">${p.id}</span><b>${esc(p.name)}</b>, ${esc(p.ort)}: ${p.notizen ? esc(p.notizen) : `${esc(p.kurz)} <i>(ohne Notiz aussortiert)</i>`} <a href="${esc(p.website)}" target="_blank" rel="noopener">Homepage</a></li>`).join('')}</ul>`;
