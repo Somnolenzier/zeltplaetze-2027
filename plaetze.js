@@ -1164,9 +1164,10 @@ const DATEN = {
     "unterkunft_mit_bad": true,
     "babybett": true
    },
-   "status": "noch nicht angefragt",
+   "status": "angefragt",
    "notizen": "",
-   "wertung": "sehr gut"
+   "wertung": "sehr gut",
+   "angefragt_am": "2026-12-11"
   },
   {
    "id": 9,
