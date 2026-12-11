@@ -3,8 +3,8 @@ const DATEN = {
  "stand": "2026-12-10",
  "reise": {
   "zeitraum": "18.–26.07.2027",
-  "personen": "14 (13 + 1 Baby)",
-  "unterbringung": "1 Hütte/Mobilheim (Eltern + Baby), 1 Stellplatz Caddy, 3 Zeltplätze (2 große 4-Personen-Zelte, 1 Kuppelzelt für 3)",
+  "personen": "13 (12 + 1 Baby)",
+  "unterbringung": "1 Hütte/Cabin (1 Erwachsene/r + Baby), 1 Stellplatz Caddy (2 Erwachsene), 3 Zeltplätze (2 große 4-Personen-Zelte, 1 Kuppelzelt für 3)",
   "pflicht": [
    "Gruppe kann zusammen stehen (reservierbare Plätze nebeneinander oder Gruppenwiese, keine freie Platzwahl)",
    "gute Sanitäranlagen laut Bewertungen",
@@ -20,10 +20,16 @@ const DATEN = {
    "Platz unter Bäumen (Schatten)",
    "Zeltbereich am Wasser"
   ],
-  "anreise": "Ab 18.07. (8 Nächte): Stellplatz für den Caddy, ein großes 4-Personen-Zelt und das Kuppelzelt. Ab 19.07. (7 Nächte): die Unterkunft und das zweite 4-Personen-Zelt; die Familie aus den USA kommt am 19. oder 20.07., gebucht wird trotzdem ab dem 19. Abreise für alle am 26.07.",
+  "anreise": "Ab 18.07. (8 Nächte): Stellplatz für den Caddy und alle drei Zelte. Ab 19.07. (7 Nächte): die Unterkunft für eine erwachsene Person mit Baby. Abreise für alle am 26.07.",
   "buchung": [
    {
-    "was": "Stellplatz VW Caddy",
+    "was": "Stellplatz VW Caddy (2 Erwachsene)",
+    "von": "2027-07-18",
+    "bis": "2027-07-26",
+    "naechte": 8
+   },
+   {
+    "was": "Zeltplatz großes 4-Personen-Zelt",
     "von": "2027-07-18",
     "bis": "2027-07-26",
     "naechte": 8
@@ -41,13 +47,7 @@ const DATEN = {
     "naechte": 8
    },
    {
-    "was": "Unterkunft mit Bad (Eltern + Baby)",
-    "von": "2027-07-19",
-    "bis": "2027-07-26",
-    "naechte": 7
-   },
-   {
-    "was": "Zeltplatz großes 4-Personen-Zelt",
+    "was": "Unterkunft (1 Erwachsene/r + Baby)",
     "von": "2027-07-19",
     "bis": "2027-07-26",
     "naechte": 7
@@ -580,7 +580,7 @@ const DATEN = {
    "offene_fragen": [
     "Können wir eine Hütte, einen Caddy-Stellplatz und 3 Zeltplätze fest nebeneinander reservieren, oder einen Teil der Zeltwiese für uns?",
     "Bekommen Zelte auf der Zeltwiese feste Plätze?",
-    "Können wir die Gruppe (14 Personen) in einer Buchung zusammenfassen?",
+    "Können wir die Gruppe (13 Personen) in einer Buchung zusammenfassen?",
     "Welche Hütte hat eigenes Bad und Heizung? Gibt es ein Babybett?",
     "Was kosten Hütte, Stellplatz, Zelte und Personen im Juli 2027?",
     "Wie hoch ist die Anzahlung, welche Stornobedingungen gelten?",
@@ -976,7 +976,7 @@ const DATEN = {
    "fazit": "Für Kinder top (Mitmachhof), Zusammenstehen möglich. Aber sehr klein, Ferienwohnung statt Hütte, und nur ein einfaches Sanitärhäuschen – unter Vorbehalt, anfragen.",
    "offene_fragen": [
     "Können wir 1 Caddy-Stellplatz und 3 Zeltplätze vom 18. bis 26.07.2027 fest nebeneinander reservieren? Wie viele Plätze gibt es insgesamt?",
-    "Was kostet das Gruppenangebot für 14 Personen (Stellplatz/Person, Kinder, Baby, Kurbeitrag)?",
+    "Was kostet das Gruppenangebot für 13 Personen (Stellplatz/Person, Kinder, Baby, Kurbeitrag)?",
     "Ist eine Ferienwohnung im Zeitraum frei, und was kostet sie 2027?",
     "Gibt es ein Babybett, einen Hochstuhl, eine Wickelmöglichkeit?",
     "Wie viele Duschen und WCs gibt es für Camper, und teilen wir sie mit anderen Gästen? Gibt es eine Spülmöglichkeit?",
@@ -1825,7 +1825,7 @@ const DATEN = {
    "foto_url": "https://static.wixstatic.com/media/f71741_87620fabf35e41809b50a8299b4f4208~mv2.jpg",
    "fazit": "Sehr naturnah: autofreie Zeltwiese am Badesee vor dem Wald, Blockhütte mit Bad direkt daneben noch frei. Aber der Caddy muss auf die andere Seeseite, Platznummern werden nie zugesagt, und das Sanitär ist knapp.",
    "offene_fragen": [
-    "Wir sind eine Familie mit 14 Personen inkl. Baby. Können Sie unsere Zeltparzellen (18.–26.07. und 19.–26.07.) verbindlich nebeneinander und neben der Blockhütte zuteilen?",
+    "Wir sind eine Familie mit 13 Personen inkl. Baby. Können Sie unsere Zeltparzellen (18.–26.07. und 19.–26.07.) verbindlich nebeneinander und neben der Blockhütte zuteilen?",
     "Reicht eine X-Large-Parzelle für ein großes 4-Personen-Zelt plus Kuppelzelt, und kann das zweite große Zelt ab 19.07. direkt daneben stehen?",
     "Gibt es für unseren VW Caddy (Schlafen/Kochen) einen Stellplatz nah an der Zeltwiese, z. B. am Parkplatz bei den Blockhäusern?",
     "Was kostet jede weitere Person je Platz (Erwachsene, Kinder, Baby)?",
@@ -1954,7 +1954,7 @@ const DATEN = {
    "offene_fragen": [
     "Können wir vom 18.07. bis 26.07.2027 den Gruppenbereich (oder einen zusammenhängenden Teil der Zeltwiese) für 3 Zelte und den VW Caddy reservieren, das zweite 4-Personen-Zelt erst ab 19.07.?",
     "Darf der Caddy als Schlaffahrzeug direkt neben den Zelten stehen?",
-    "Wie wird der Gruppenbereich berechnet? Bitte ein Angebot für 14 Personen inkl. Baby.",
+    "Wie wird der Gruppenbereich berechnet? Bitte ein Angebot für 13 Personen inkl. Baby.",
     "Gibt es im Gruppenbereich Schatten, Strom und Wasser, und wie weit ist es zum Waschhaus?",
     "Sind Lagerfeuer am Bach erlaubt?",
     "Haben Sie selbst Zimmer, oder empfehlen Sie eine Ferienwohnung mit Bad und Babybett in der Nähe?",
@@ -2086,7 +2086,7 @@ const DATEN = {
    "fazit": "Naturnaher Familienplatz mit abgeschirmter Gruppen-Zeltwiese am Waldrand direkt an der Alm, viel für Kinder und keine Anzahlung oder Stornogebühr. Haken: Bahnlinie mit Pfeifen ab 6 Uhr, keine Unterkunft mit Bad am Platz (Ferienwohnung mit Babybett 7 Gehminuten entfernt), und ob der Caddy mit auf die Wiese darf, ist offen.",
    "offene_fragen": [
     "Darf unser VW Caddy (Schlafen/Kochen) direkt bei den Zelten auf der Zeltwiese stehen?",
-    "Wie wird abgerechnet: zählt jedes Zelt als eigener Zeltplatz, oder gibt es einen Gruppenpreis für 14 Personen?",
+    "Wie wird abgerechnet: zählt jedes Zelt als eigener Zeltplatz, oder gibt es einen Gruppenpreis für 13 Personen?",
     "Ist vom 18.–26.07.2027 ein Zeltlager einer anderen Gruppe auf der Zeltwiese gebucht?",
     "Können wir eine Ecke mit Schatten nahe an der Alm reservieren, möglichst weit weg vom Bahnübergang?",
     "Werden die Mobilheime noch vermietet, und haben sie ein eigenes Bad?",
